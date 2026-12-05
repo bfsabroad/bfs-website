@@ -249,10 +249,10 @@ function evaluate(inp) {
 
 /* লাইভ EMGS আনা — দিনে একবার নতুন করে আনে, আনার পর পেজ আবার আঁকে */
 function refreshLiveEmgs() {
-  if (!CONFIG.sheetUrl) return;
+  const url = CONFIG.emgsLiveUrl || (CONFIG.sheetUrl ? CONFIG.sheetUrl + "?action=emgs" : ""); if (!url) return;
   let cached = null; try { cached = JSON.parse(localStorage.getItem(EMGS_LIVE_KEY) || "null"); } catch {}
   if (cached && Date.now() - cached.at < 6 * 3600e3) return;
-  fetch(CONFIG.sheetUrl + "?action=emgs").then((r) => r.json()).then((d) => {
+  fetch(url, { cache: "no-cache" }).then((r) => r.json()).then((d) => {
     if (!d || d.ok === false) return;
     try { localStorage.setItem(EMGS_LIVE_KEY, JSON.stringify({ at: Date.now(), d: d.emgs })); } catch {}
     if (applyLiveEmgs(d.emgs)) document.dispatchEvent(new Event("bfs:lang"));
