@@ -9,13 +9,13 @@
   },
   "city": {
    "checked": "05/12/2026",
-   "status": "ok",
+   "status": "site did not open (403)",
    "url": "https://city.edu.my/admission-scholarships/international-students/",
    "rm": 3810
   },
   "ucsi": {
    "checked": null,
-   "status": "number not found",
+   "status": "site did not open (403)",
    "url": "https://www.ucsiuniversity.edu.my/admission-procedure/international/Kuala-lumpur"
   },
   "uow": {
@@ -32,7 +32,7 @@
   },
   "bac": {
    "checked": null,
-   "status": "number not found",
+   "status": "site did not open (403)",
    "url": "https://www.bac.edu.my/bac/applying-for-your-student-visa/"
   },
   "lsbf": {
