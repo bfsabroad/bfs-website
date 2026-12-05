@@ -144,7 +144,7 @@ function loginUser(name, phone, extra = {}) {
   const u = all[ph] || { phone: ph, created: new Date().toISOString(), saved: [], docs: {} };
   if (name) u.name = name.trim();
   Object.assign(u, extra); saveUser(u);
-  if (!u.crm && window.BFSCRM) setTimeout(() => crmSync(extra.crmSource), 0);   // website-এ যেখানেই প্রোফাইল তৈরি হোক (ফর্ম, ড্যাশবোর্ড, বুকিং) — CRM-এ lead হয়
+  if (!(u.crm && u.crmV === CRM_V) && window.BFSCRM) setTimeout(() => crmSync(extra.crmSource), 0);   // website-এ যেখানেই প্রোফাইল তৈরি হোক (ফর্ম, ড্যাশবোর্ড, বুকিং) — CRM-এ lead হয়
   return u;
 }
 
@@ -449,7 +449,7 @@ function fbLead(u, source) {
 
 /* ---------- CRM-এর সাথে মিল: website-এর Student ID = CRM-এর Student ID (যেমন BFS1001) ----------
    একই ফোন নাম্বারে CRM-এ আগে থেকে রেকর্ড থাকলে সেই ID-টাই আসে, নতুন রেকর্ড হয় না। সংযোগ না পেলে পরের পেজে আবার চেষ্টা হয়। */
-const CRM_V = 2;
+const CRM_V = 3;   // ৩: ৫ ডিসেম্বর ২০২৬ নতুন Supabase (bfsabroad) — পুরোনো ব্রাউজারের student-রা আবার নতুন CRM-এ যায়
 function crmSync(source) {      // একসাথে দুবার ডাকলেও একটাই অনুরোধ যায়, তাই ডবল রেকর্ড হয় না
   if (!crmSync.p) crmSync.p = crmSyncNow(source).finally(() => { crmSync.p = null; });
   return crmSync.p;

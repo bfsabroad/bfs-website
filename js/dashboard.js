@@ -37,7 +37,7 @@ function loginView(msg = "") {
       try {
         const r = await BFSCRM.login(id, pin);
         if (!r) { btn.disabled = false; return err(T("নাম্বার/ID বা PIN মিলছে না। আবার দেখে লিখুন।", "Number/ID or PIN does not match.")); }
-        loginUser(r.name, r.phone || id, { id: r.sid, pin, crm: true, crmV: 2 }); BFSCRM.remember(r.sid, pin); LG = null; render();
+        loginUser(r.name, r.phone || id, { id: r.sid, pin, crm: true, crmV: CRM_V }); BFSCRM.remember(r.sid, pin); LG = null; render();
       } catch (ex) { btn.disabled = false; err(/locked/.test(ex.message) ? T("অনেকবার ভুল PIN দেওয়া হয়েছে। ১৫ মিনিট পরে আবার চেষ্টা করুন।", "Too many wrong tries. Please try again in 15 minutes.") : T("সংযোগে সমস্যা হচ্ছে। একটু পরে আবার চেষ্টা করুন।", "Connection problem. Please try again shortly.")); }
     };
     return;
@@ -57,7 +57,7 @@ function loginView(msg = "") {
       LG = "in"; loginView(T("এই নাম্বারে আগে থেকেই অ্যাকাউন্ট আছে। PIN দিয়ে Sign in করুন (PIN না থাকলে “PIN ভুলে গেছেন?” চাপুন)।", "This number already has an account. Sign in with your PIN (tap “Forgot your PIN?” if you don't have one)."));
       $("#inId").value = p; return;
     }
-    const cu = loginUser(n, p, { id: r.sid, pin: r.pin, crm: true, crmV: 2 }); BFSCRM.remember(r.sid, r.pin);
+    const cu = loginUser(n, p, { id: r.sid, pin: r.pin, crm: true, crmV: CRM_V }); BFSCRM.remember(r.sid, r.pin);
     if (isNew) { sendLead("new_visitor", { name: cu.name, phone: cu.phone, source: "dashboard" }); fbLead(cu, "dashboard"); }
     LG = null; render();
     if (cu && cu.pin) toast(T(`অ্যাকাউন্ট তৈরি হয়েছে! ID ${cu.id}, PIN ${cu.pin} — লিখে রাখুন`, `Account created! ID ${cu.id}, PIN ${cu.pin} — note it down`));
