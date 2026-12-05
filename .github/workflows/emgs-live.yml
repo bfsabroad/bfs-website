@@ -1,0 +1,24 @@
+# প্রতিদিন সকাল ৮টায় (বাংলাদেশ সময়) ইউনিভার্সিটির ওয়েবসাইট থেকে EMGS ফি পড়ে data/emgs-live.json হালনাগাদ করে।
+# Actions ট্যাব → "EMGS live fees" → Run workflow দিয়ে এখনই চালানো যায়।
+name: EMGS live fees
+on:
+  schedule:
+    - cron: "0 2 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - run: node .github/emgs-live.mjs
+      - name: Commit if changed
+        run: |
+          git config user.name "emgs-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/emgs-live.json
+          git diff --cached --quiet || (git commit -m "EMGS live fees $(date -u +%F)" && git push)
