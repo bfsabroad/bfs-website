@@ -8,13 +8,14 @@
    "url": "https://university.segi.edu.my/international-students/"
   },
   "city": {
-   "checked": null,
-   "status": "site did not open (403)",
-   "url": "https://city.edu.my/admission-scholarships/international-students/"
+   "checked": "05/12/2026",
+   "status": "ok",
+   "url": "https://city.edu.my/admission-scholarships/international-students/",
+   "rm": 3810
   },
   "ucsi": {
    "checked": null,
-   "status": "site did not open (403)",
+   "status": "number not found",
    "url": "https://www.ucsiuniversity.edu.my/admission-procedure/international/Kuala-lumpur"
   },
   "uow": {
