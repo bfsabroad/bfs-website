@@ -1,6 +1,6 @@
 {
  "ok": true,
- "updated": "06/12/2026",
+ "updated": "07/12/2026",
  "emgs": {
   "segi": {
    "checked": null,
@@ -20,13 +20,13 @@
   },
   "uow": {
    "rm": 3200,
-   "checked": "06/12/2026",
+   "checked": "07/12/2026",
    "status": "ok",
    "url": "https://www.uow.edu.my/study-at-uow-malaysia/international-student/application/"
   },
   "cyberjaya": {
    "rm": 2800,
-   "checked": "06/12/2026",
+   "checked": "07/12/2026",
    "status": "ok",
    "url": "https://cyberjaya.edu.my/admission/financial-aid-options/fees-structure-international"
   },
@@ -37,19 +37,19 @@
   },
   "lsbf": {
    "rm": 3000,
-   "checked": "06/12/2026",
+   "checked": "07/12/2026",
    "status": "ok",
    "url": "https://lsbf.edu.my/admissions/international-students/"
   },
   "klust": {
    "rm": 3100,
-   "checked": "06/12/2026",
+   "checked": "07/12/2026",
    "status": "ok",
    "url": "https://klust.edu.my/admissions/international-students/"
   },
   "genovasi": {
    "rm": 3150,
-   "checked": "06/12/2026",
+   "checked": "07/12/2026",
    "status": "ok",
    "url": "https://www.genovasi.edu.my/copy-of-malaysia"
   }
