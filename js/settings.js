@@ -12,14 +12,14 @@ const SITE = {
   /* ---------- ১) ফোন নাম্বার (ফুটার আর অফিস ভিজিট পেজে দেখায়) ---------- */
   phones: [
     { number: "+880 1712-344868", label: { bn: "অফিস", en: "Office" }, show: true },
-    { number: "+880 1341-084428", label: { bn: "অফিস", en: "Office" }, show: true },
+    { number: "+880 1712-340770", label: { bn: "অফিস", en: "Office" }, show: true },
     { number: "+880 1XXX-XXXXXX", label: { bn: "কাউন্সেলিং (ডেমো)", en: "Counselling (demo)" }, show: false },   // ডেমো — আসল নাম্বার দিয়ে show: true করুন
     { number: "+880 1XXX-XXXXXX", label: { bn: "IELTS সেন্টার (ডেমো)", en: "IELTS centre (demo)" }, show: false },  // ডেমো
     { number: "+880 1XXX-XXXXXX", label: { bn: "অ্যাকাউন্টস (ডেমো)", en: "Accounts (demo)" }, show: false },         // ডেমো
   ],
 
   /* লাইভ চ্যাট আর বুকিংয়ের WhatsApp নাম্বার — শুধু সংখ্যা, দেশের কোড সহ (880…) */
-  whatsapp: "8801734788347",
+  whatsapp: "8801884098203",
 
   /* ---------- ২) সোশ্যাল মিডিয়া (ফুটারে আইকন) ---------- */
   /* link খালি ("") থাকলে বা show: false হলে ওই আইকন দেখাবে না */
@@ -34,10 +34,10 @@ const SITE = {
 
   /* ---------- ৩) অফার / ক্যাম্পেইন (উপরে আর হোম পেজে, সময় গোনা সহ) ---------- */
   offer: {
-    show: false,                         // true দিলে দেখাবে, false দিলে লুকাবে
-    ends: "2026-12-31 23:59",            // শেষ হওয়ার তারিখ ও সময় (বছর-মাস-দিন ঘণ্টা:মিনিট)। সময় পার হলে নিজে থেকে লুকাবে
-    title: { bn: "🎉 ডিসেম্বর ইনটেক অফার", en: "🎉 December intake offer" },
-    text:  { bn: "এই মাসে ফাইল ওপেন করলে ফ্রি এয়ারপোর্ট পিকআপ আর IELTS ক্লাসে বিশেষ ছাড়", en: "Open your file this month and get a free airport pickup plus a special IELTS class discount" },
+    show: true,                         // true দিলে দেখাবে, false দিলে লুকাবে
+    ends: "2026-12-9 23:59",            // শেষ হওয়ার তারিখ ও সময় (বছর-মাস-দিন ঘণ্টা:মিনিট)। সময় পার হলে নিজে থেকে লুকাবে
+    title: { bn: "🎉 Meet Miss kimi", en: "🎉 Meet Miss kimi" },
+    text:  { bn: "Inti International University, Representiative", en: "Inti International University, Representiative" },
     button: { bn: "অফারটা নিন", en: "Get the offer" },
     link: "visit.html",                  // বাটনে চাপলে কোথায় যাবে
     top: true,                           // সব পেজের একদম উপরে সরু বার
