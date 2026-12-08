@@ -35,7 +35,7 @@ const SITE = {
   /* ---------- ৩) অফার / ক্যাম্পেইন (উপরে আর হোম পেজে, সময় গোনা সহ) ---------- */
   offer: {
     show: true,                         // true দিলে দেখাবে, false দিলে লুকাবে
-    ends: "2026-12-09 9:59",            // শেষ হওয়ার তারিখ ও সময় (বছর-মাস-দিন ঘণ্টা:মিনিট)। সময় পার হলে নিজে থেকে লুকাবে
+    ends: "2026-12-09 09:59",            // শেষ হওয়ার তারিখ ও সময় (বছর-মাস-দিন ঘণ্টা:মিনিট)। সময় পার হলে নিজে থেকে লুকাবে
     title: { bn: "🎉 Meet Miss kimi", en: "🎉 Meet Miss kimi" },
     text:  { bn: "Inti International University, Representiative", en: "Inti International University, Representiative" },
     button: { bn: "অফারটা নিন", en: "Get the offer" },
