@@ -29,7 +29,7 @@ const SITE = {
     { name: "YouTube",   icon: "youtube",   link: "https://www.youtube.com/",   show: true },   // ডেমো
     { name: "TikTok",    icon: "tiktok",    link: "https://www.tiktok.com/",    show: true },   // ডেমো
     { name: "LinkedIn",  icon: "linkedin",  link: "https://www.linkedin.com/",  show: false },
-    { name: "WhatsApp",  icon: "whatsapp",  link: "https://wa.me/8801884098203", show: true },
+    { name: "WhatsApp",  icon: "whatsapp",  link: "https://wa.me/8801340110000", show: true },
   ],
 
   /* ---------- ৩) অফার / ক্যাম্পেইন (উপরে আর হোম পেজে, সময় গোনা সহ) ---------- */
