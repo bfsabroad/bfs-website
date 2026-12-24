@@ -1,6 +1,6 @@
 {
  "ok": true,
- "updated": "23/12/2026",
+ "updated": "24/12/2026",
  "emgs": {
   "segi": {
    "checked": null,
@@ -8,7 +8,7 @@
    "url": "https://university.segi.edu.my/international-students/"
   },
   "city": {
-   "checked": "23/12/2026",
+   "checked": "24/12/2026",
    "status": "ok",
    "url": "https://city.edu.my/admission-scholarships/international-students/",
    "rm": 3810
@@ -20,7 +20,7 @@
   },
   "uow": {
    "rm": 3200,
-   "checked": "23/12/2026",
+   "checked": "24/12/2026",
    "status": "ok",
    "url": "https://www.uow.edu.my/study-at-uow-malaysia/international-student/application/"
   },
@@ -37,19 +37,19 @@
   },
   "lsbf": {
    "rm": 3000,
-   "checked": "23/12/2026",
+   "checked": "24/12/2026",
    "status": "ok",
    "url": "https://lsbf.edu.my/admissions/international-students/"
   },
   "klust": {
    "rm": 3100,
-   "checked": "23/12/2026",
+   "checked": "24/12/2026",
    "status": "ok",
    "url": "https://klust.edu.my/admissions/international-students/"
   },
   "genovasi": {
    "rm": 3150,
-   "checked": "23/12/2026",
+   "checked": "24/12/2026",
    "status": "ok",
    "url": "https://www.genovasi.edu.my/copy-of-malaysia"
   }
