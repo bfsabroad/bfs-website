@@ -596,7 +596,7 @@ function botReply(text) {
     out.push(t("lc.unis", { n: names.length, l: names.slice(0, 8).join(", ") }), `<a class="chat-link" href="universities.html">${t("unis.view")} →</a>`);
   }
   const topics = [[/ielts|english|ইংরেজি|ইংলিশ|pte|toefl|duolingo|linguaskill/, "lc.ielts"], [/visa|ভিসা/, "lc.visa"], [/document|ডকুমেন্ট|কাগজ|পেপার|সার্টিফিকেট/, "lc.docs"],
-    [/scholar|স্কলার|ছাড়|discount/, "lc.scholar"], [/office|অফিস|address|ঠিকানা|location|where is your/, "lc.office"], [/eligib|যোগ্য|এলিজিবল|সুযোগ পাব|পারব/, "lc.elig"],
+    [/scholar|স্কলার|ছাড়(?!া)|discount/, "lc.scholar"], [/office|অফিস|address|ঠিকানা|location|where is your/, "lc.office"], [/eligib|যোগ্য|এলিজিবল|সুযোগ পাব|পারব/, "lc.elig"],
     [/thank|ধন্যবাদ|thanks/, "lc.thanks"], [/^\s*(hi|hello|hey|salam|assalam)|সালাম|আসসালামু|হ্যালো|হাই/, "lc.hi"], [/job|work|part.?time|কাজ|চাকরি|জব/, "lc.job"],
     [/hostel|accommodation|room|থাকা|বাসা|রুম|হোস্টেল/, "lc.room"], [/bankstatement|bank statement|ব্যাংক স্টেটমেন্ট/, "lc.bank"], [/intake|session|semester|কখন ভর্তি|ইনটেক|সেশন|কবে/, "lc.intake"], [/gap|গ্যাপ|বিরতি/, "lc.gap"],
     [/spouse|wife|husband|family|বউ|স্ত্রী|স্বামী|পরিবার/, "lc.spouse"], [/credit transfer|ক্রেডিট|transfer|uk|usa|australia|canada/, "lc.ct"],
