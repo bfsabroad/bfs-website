@@ -4,7 +4,7 @@ const STR = {
   "nav.home": ["হোম", "Home"], "nav.unis": ["ইউনিভার্সিটি", "Universities"], "nav.elig": ["Eligibility চেক", "Eligibility"],
   "nav.cost": ["খরচ", "Costs"], "nav.about": ["আমাদের সম্পর্কে", "About us"], "nav.book": ["ফ্রি অফিস ভিজিট", "Book free visit"], "nav.portal": ["স্টুডেন্ট পোর্টাল", "Student portal"],
   "nav.dash": ["আমার ড্যাশবোর্ড", "My dashboard"], "nav.apply": ["অনলাইন আবেদন", "Apply online"], "foot.staff": ["স্টাফ লগইন", "Staff login"], "nav.menu": ["মেনু", "Menu"],
-  "foot.tag": ["মালয়েশিয়ায় পড়াশোনার বিশ্বস্ত সঙ্গী — Bright Future by Sam × IELTS Centre by Sam", "Your trusted partner for studying in Malaysia — Bright Future by Sam × IELTS Centre by Sam"],
+  "foot.tag": ["মালয়েশিয়ায় পড়াশোনার বিশ্বস্ত সঙ্গী — Bright Future by Sam × IELTS Centre Bangladesh", "Your trusted partner for studying in Malaysia — Bright Future by Sam × IELTS Centre Bangladesh"],
   "cd.d": ["দিন", "Days"], "cd.h": ["ঘণ্টা", "Hours"], "cd.m": ["মিনিট", "Min"], "cd.s": ["সেকেন্ড", "Sec"], "cd.k": ["সীমিত সময়ের অফার", "Limited-time offer"], "cd.left": ["বাকি", "Ends in"],
   "home.svcS": ["ভর্তি থেকে মালয়েশিয়ায় পৌঁছানো পর্যন্ত — সব কাজে আমরা পাশে আছি", "From admission to landing in Malaysia — we are with you at every step"],
   "foot.explore": ["এক্সপ্লোর", "Explore"], "foot.contact": ["যোগাযোগ", "Contact"], "foot.chat": ["লাইভ চ্যাট", "Live chat"],
@@ -41,7 +41,7 @@ const STR = {
   "c.askMsg": ["আমি এই প্রোগ্রাম সম্পর্কে জানতে চাই: {p} ({u})", "I'd like to know about this programme: {p} ({u})"],
 
   /* home */
-  "home.eyebrow": ["Bright Future by Sam × IELTS Centre by Sam", "Bright Future by Sam × IELTS Centre by Sam"],
+  "home.eyebrow": ["Bright Future by Sam × IELTS Centre Bangladesh", "Bright Future by Sam × IELTS Centre Bangladesh"],
   "home.h1a": ["মালয়েশিয়ায় পড়াশোনা", "Study in Malaysia"], "home.h1b": ["তোমার স্বপ্ন, আমাদের দায়িত্ব", "Your dream, our responsibility"],
   "home.lead": ["সহজ Admission, ২০–৩০ দিনে ভিসা, IELTS ও Bank Statement-এর ঝামেলা ছাড়াই — ৪০+ টপ ইউনিভার্সিটি থেকে তোমার জন্য সেরাটা বেছে নিই আমরা।", "Easy admission, a visa in 20–30 days and no IELTS or bank statement hassle — we help you pick the best of 40+ top universities."],
   "home.cta1": ["ফ্রি Eligibility চেক", "Free eligibility check"], "home.cta2": ["অফিসে ফ্রি কাউন্সেলিং", "Free office counselling"],
@@ -189,7 +189,7 @@ const STR = {
 
   /* about */
   "a.K": ["আমাদের সম্পর্কে", "About us"], "a.T": ["Bright Future by Sam", "Bright Future by Sam"],
-  "a.S": ["IELTS Centre by Sam-এর সাথে মিলে আমরা বাংলাদেশি শিক্ষার্থীদের মালয়েশিয়ায় পড়াশোনার পুরো যাত্রায় পাশে থাকি — কাউন্সেলিং থেকে এয়ারপোর্ট পিকআপ পর্যন্ত।", "Together with IELTS Centre by Sam, we guide Bangladeshi students through every step of studying in Malaysia — from counselling to airport pickup."],
+  "a.S": ["IELTS Centre Bangladesh-এর সাথে মিলে আমরা বাংলাদেশি শিক্ষার্থীদের মালয়েশিয়ায় পড়াশোনার পুরো যাত্রায় পাশে থাকি — কাউন্সেলিং থেকে এয়ারপোর্ট পিকআপ পর্যন্ত।", "Together with IELTS Centre Bangladesh, we guide Bangladeshi students through every step of studying in Malaysia — from counselling to airport pickup."],
   "a.teamT": ["আমাদের লিডারশিপ", "Our leadership"], "a.svcK": ["সার্ভিস", "Services"], "a.svcT": ["আমরা যা যা করি", "What we do for you"],
   "a.faqK": ["প্রশ্ন-উত্তর", "FAQ"], "a.faqT": ["সাধারণ প্রশ্ন", "Common questions"],
 
