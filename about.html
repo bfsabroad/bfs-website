@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>About Us — Bright Future by Sam</title>
-<meta name="description" content="Bright Future by Sam × IELTS Centre by Sam — টিম, সার্ভিস ও প্রশ্ন-উত্তর।">
+<meta name="description" content="Bright Future by Sam × IELTS Centre Bangladesh — টিম, সার্ভিস ও প্রশ্ন-উত্তর।">
 <link rel="icon" href="images/bfs-logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css?v=45">
+<link rel="stylesheet" href="css/style.css?v=46">
 <link rel="stylesheet" href="css/color.css">
 </head>
 <body>
@@ -31,8 +31,7 @@
   <div class="why-us reveal"><div><span class="kicker" data-i18n="a.whyK"></span><h2 class="h2" data-i18n="a.whyT"></h2><p class="sub" data-i18n="a.whyS"></p></div><ul id="whyUs"></ul></div>
 </div></section>
 <section class="sec sec-tint"><div class="wrap">
-  <div class="head center"><h2 class="h2" id="leadT"></h2><p class="sub" id="leadS"></p></div>
-  <div class="lead-top" id="leadTop"></div>
+  <div id="leadTop"></div>
   <div class="lead-grid" id="team"></div>
 </div></section>
 <section class="sec sec-tint"><div class="wrap narrow">
@@ -46,10 +45,10 @@
 </main>
 <footer id="site-footer"></footer>
 <script src="js/firebase-config.js?v=32"></script>
-<script src="js/i18n.js?v=36"></script>
+<script src="js/i18n.js?v=37"></script>
 <script src="js/data.js?v=39"></script>
 <script src="js/settings.js?v=35"></script>
-<script src="js/leaders.js?v=37"></script>
+<script src="js/leaders.js?v=38"></script>
 <script src="js/crm/config.js?v=35"></script>
 <script src="js/crm/catalog.js?v=35"></script>
 <script src="js/crm/weblink.js?v=36"></script>
@@ -61,8 +60,9 @@ function renderAbout() {
   const ini = (n) => esc(String(n || "?").split(/\s+/).filter(Boolean).slice(0, 2).map((w) => w[0]).join("").toUpperCase());
   const card = (m, big) => `<div class="tm ${big ? "tm-big" : ""} reveal"><div class="tm-ph">${m.photo ? `<img src="${esc(m.photo)}" alt="${esc(m.name)}" loading="lazy" onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'tm-ini',textContent:'${ini(m.name)}'}))">` : `<span class="tm-ini">${ini(m.name)}</span>`}</div><div class="tm-b"><b>${esc(m.name)}</b><span>${esc(L(m.role))}</span>${L(m.bio) ? `<p>${esc(L(m.bio))}</p>` : ""}</div></div>`;
   const ppl = (typeof TEAM !== "undefined" ? TEAM : []).filter((m) => m && m.show !== false && m.name);
-  $("#leadT").textContent = (typeof LEADERS_TITLE !== "undefined" && L(LEADERS_TITLE)) || t("a.teamT"); $("#leadS").textContent = (typeof LEADERS_SUB !== "undefined" && L(LEADERS_SUB)) || "";
-  $("#leadTop").innerHTML = ppl.length ? card(ppl[0], true) : "";
+  /* প্রথম জন: বড় ছবি বাঁয়ে, নাম আর পরিচিতি ডানে। বাকিরা (থাকলে) নিচে ছোট কার্ডে */
+  const top = ppl[0], word = (typeof LEADERS_TITLE !== "undefined" && L(LEADERS_TITLE)) || t("a.teamT"), about = top ? L(top.bio) || (typeof LEADERS_SUB !== "undefined" && L(LEADERS_SUB)) || "" : "";
+  $("#leadTop").innerHTML = top ? `<div class="lead-one reveal"><div class="lead-ph">${top.photo ? `<img src="${esc(top.photo)}" alt="${esc(top.name)}" loading="lazy">` : `<span class="tm-ini">${ini(top.name)}</span>`}</div><div class="lead-tx"><span class="kicker">${esc(word)}</span><h2>${esc(top.name)}</h2><p class="lead-role">${esc(L(top.role))}</p>${about ? `<p class="lead-bio">${esc(about)}</p>` : ""}</div></div>` : "";
   $("#team").innerHTML = ppl.slice(1).map((m) => card(m)).join("");
   $("#icV").innerHTML = icon("target"); $("#icM").innerHTML = icon("spark");
   $("#vision").textContent = L(ABOUT.vision);
