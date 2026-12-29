@@ -1,0 +1,14 @@
+/* 2nd color: maroon আর সোনালি আগের মতোই, সাদার জায়গায় cream। শুধু রঙের নাম বদলায়, ডিজাইন একই। */
+:root{
+  --white:#FBF2E5; --white-rgb:251 242 229;
+  --bg:#FBF2E5; --bg-rgb:251 242 229; --surface:#FBF2E5; --surface-2:#F4E4D2; --line:#E7D0B8;
+  --primary-soft:#F1DDC9; --gold-soft:#F4E2C8; --ink-2:#463a38; --muted:#67595A;
+  --tint-1:#F6E8D7; --tint-2:#F1DDC9; --tint-3:#F4E4D2; --tint-4:#F6E8D7; --tint-5:#F1DDC9;
+}
+/* ইউনিভার্সিটির লোগোর ছবির সাদা অংশও cream-এ মিশে যায় */
+.uni-logo img,.m-logo img,.lm-item img,.prog-uni img,.pu-logo img,.s-uni img,.uni-opt img{mix-blend-mode:multiply}
+/* গাঢ় জায়গার সাদা BFS লোগো cream (ঠিকানা css/ ফোল্ডার থেকে, কারণ চালু ফাইলটা css/color.css) */
+img[src*="bfs-logo-white"]{content:url("../images/bfs-logo-cream.png")}
+/* cream-এর উপর ছোট সোনালি লেখা যেন পড়া যায়, তাই একটু গাঢ় সোনালি */
+.kicker,.why:not(:first-child) .why-n,.tm-b span,.sres h4,.m-info h4,.badge.top,.lv-E,.lv-C{color:#7f5610}
+.lc-wa{color:#0b3d2e}
