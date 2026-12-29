@@ -83,7 +83,7 @@ function setupPortal(u) {
   if (PF && PF_KEY === key) { PF.contentWindow && PF.contentWindow.postMessage({ bfs: "dash", lang: LANG }, portalOrigin()); $("#dpT").textContent = isBn() ? "📂 আমার ফাইলের অবস্থা" : "📂 My file status"; return; }
   PF_KEY = key; box.hidden = false;
   box.innerHTML = `<div class="d-portal-h"><h2 id="dpT">${isBn() ? "📂 আমার ফাইলের অবস্থা" : "📂 My file status"}</h2></div>
-    <div class="d-portal-w"><div class="d-portal-load" id="dpLoad"><div class="bfs-ld" role="status" aria-label="Loading"><img src="images/bfs-logo.png" alt=""><span class="bfs-ld-o"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23 12c0-1.2-1.6-1.8-3-1.8h-5.2L9.5 1.5H7.2l2.6 8.7H5.2L3.2 7.6H1.5L2.7 12 1.5 16.4h1.7l2-2.6h4.6l-2.6 8.7h2.3l5.3-8.7H20c1.4 0 3-.6 3-1.8z"/></svg></span></div></div><iframe id="pFrame" title="Student portal" src="${esc(BFSCRM.portalUrl())}?embed=1&lang=${LANG}" style="height:420px"></iframe></div>`;
+    <div class="d-portal-w"><div class="d-portal-load" id="dpLoad"><div class="bfs-ld w" role="status" aria-label="Loading"><img src="images/bfs-logo-white-sm.png" alt=""><span class="bfs-ld-o"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23 12c0-1.2-1.6-1.8-3-1.8h-5.2L9.5 1.5H7.2l2.6 8.7H5.2L3.2 7.6H1.5L2.7 12 1.5 16.4h1.7l2-2.6h4.6l-2.6 8.7h2.3l5.3-8.7H20c1.4 0 3-.6 3-1.8z"/></svg></span></div></div><iframe id="pFrame" title="Student portal" src="${esc(BFSCRM.portalUrl())}?embed=1&lang=${LANG}" style="height:420px"></iframe></div>`;
   PF = $("#pFrame", box);
 }
 window.addEventListener("message", (e) => {
