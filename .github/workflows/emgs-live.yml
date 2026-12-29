@@ -1,9 +1,9 @@
-# প্রতিদিন সকাল ৮টায় (বাংলাদেশ সময়) ইউনিভার্সিটির ওয়েবসাইট থেকে EMGS ফি পড়ে data/emgs-live.json হালনাগাদ করে।
+# প্রতিদিন সকাল ১১:৪০-এ (বাংলাদেশ সময়) ইউনিভার্সিটির ওয়েবসাইট থেকে EMGS ফি পড়ে data/emgs-live.json হালনাগাদ করে।
 # Actions ট্যাব → "EMGS live fees" → Run workflow দিয়ে এখনই চালানো যায়।
 name: EMGS live fees
 on:
   schedule:
-    - cron: "0 2 * * *"
+    - cron: "40 5 * * *"
   workflow_dispatch:
 permissions:
   contents: write
