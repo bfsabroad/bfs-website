@@ -986,7 +986,7 @@ a.ref:hover{opacity:.8}
 .d-portal{margin:0 0 24px;scroll-margin-top:90px}
 .d-portal-h{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin-bottom:10px}
 .d-portal-h h2{font-size:1.35rem;margin:0}
-.d-portal-w{position:relative}.d-portal-load{min-height:270px;display:grid;place-items:center}.d-portal-load[hidden]{display:none}.d-portal-load:not([hidden])+iframe{position:absolute;inset:0;visibility:hidden}
+.d-portal-w{position:relative}.d-portal-load{min-height:380px;display:grid;place-items:center;border-radius:20px;background:radial-gradient(500px 320px at 88% 8%,rgba(201,151,63,.32),transparent 60%),radial-gradient(460px 380px at 0% 100%,rgba(157,29,53,.75),transparent 60%),linear-gradient(140deg,#3d0a15 0%,#6a1125 55%,#7a1428 100%)}.d-portal-load[hidden]{display:none}.d-portal-load:not([hidden])+iframe{position:absolute;inset:0;visibility:hidden}
 #pFrame{display:block;width:100%;border:0;background:transparent;transition:height .25s}
 
 /* ===== v1.2b: লোগো সংখ্যার পরে, বাটনে স্পষ্ট তীর, সুন্দর অফার ===== */
@@ -1158,4 +1158,6 @@ a.ref:hover{opacity:.8}
 .bfs-ld-o svg{position:absolute;left:50%;top:-5px;width:36px;height:36px;margin-left:-16px;fill:currentColor}
 @keyframes bfsLdR{to{transform:rotate(360deg)}}
 @keyframes bfsLdP{50%{transform:scale(1.05)}}
+/* সাদা লোগো, মেরুন পেছনে (v1.20) */
+.bfs-ld.w{width:250px;height:250px;color:#fff}.bfs-ld.w img{width:146px}.bfs-ld.w::before{border-color:#f1d9a6}.bfs-ld.w .bfs-ld-o svg{width:42px;height:42px;margin-left:-19px;top:-9px}
 @media (prefers-reduced-motion:reduce){.bfs-ld img,.bfs-ld-o{animation:none}}
